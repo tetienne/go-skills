@@ -1,0 +1,58 @@
+{
+  "name": "go-skills",
+  "owner": {
+    "name": "Thibaut Etienne"
+  },
+  "metadata": {
+    "description": "Authoritative Go skills for Claude Code — written by spf13 (creator of Cobra, Viper, Hugo). Covers idiomatic Go patterns, CLI architecture, and spec review.",
+    "version": "1.0.0",
+    "pluginRoot": "."
+  },
+  "plugins": [
+    {
+      "name": "go",
+      "source": "./go",
+      "description": "Idiomatic Go patterns and best practices — package design, error handling, interfaces, concurrency, testing, and project layout.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Steve Francia"
+      },
+      "homepage": "https://github.com/tetienne/go-skills",
+      "repository": "https://github.com/tetienne/go-skills",
+      "license": "MIT",
+      "keywords": ["go", "golang", "idiomatic", "patterns"],
+      "category": "languages",
+      "tags": ["go", "golang", "testing", "concurrency"]
+    },
+    {
+      "name": "cobra-viper",
+      "source": "./cobra-viper",
+      "description": "Definitive guide to building CLI applications with Cobra and Viper — command-first architecture, configuration management, environment variable binding, and in-memory CLI testing.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Steve Francia"
+      },
+      "homepage": "https://github.com/tetienne/go-skills",
+      "repository": "https://github.com/tetienne/go-skills",
+      "license": "MIT",
+      "keywords": ["go", "cli", "cobra", "viper"],
+      "category": "languages",
+      "tags": ["go", "cli", "cobra", "viper", "configuration"]
+    },
+    {
+      "name": "go-spec-reviewer",
+      "source": "./go-spec-reviewer",
+      "description": "Review design specification documents for Go programs before implementation begins, applying Go philosophy and Cobra/Viper CLI conventions.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Steve Francia"
+      },
+      "homepage": "https://github.com/tetienne/go-skills",
+      "repository": "https://github.com/tetienne/go-skills",
+      "license": "MIT",
+      "keywords": ["go", "spec-review", "design"],
+      "category": "languages",
+      "tags": ["go", "spec-review", "design", "cobra", "viper"]
+    }
+  ]
+}

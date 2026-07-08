@@ -1,0 +1,13 @@
+{
+  "name": "go-spec-reviewer",
+  "description": "Review design specification documents for Go programs before implementation begins. Applies Go philosophy — simplicity, composition, explicit errors, context propagation — plus Cobra/Viper CLI conventions where applicable.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Steve Francia",
+    "email": "steve.francia@gmail.com"
+  },
+  "homepage": "https://github.com/tetienne/go-skills",
+  "repository": "https://github.com/tetienne/go-skills",
+  "license": "MIT",
+  "keywords": ["go", "golang", "spec-review", "design", "cobra", "viper"]
+}
