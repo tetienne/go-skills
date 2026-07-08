@@ -31,11 +31,28 @@ It strips away the noise and focuses on the actual architectures used by the Go 
 
 The core language idioms. This covers fundamental Go philosophy, proper interface design, standard-library-compliant testing, and concurrency patterns. **Stop writing Java in Go.** Read this first.
 
-### 2. [CLI Architecture: Cobra & Viper](./cobra-viper/SKILL.md)
+### 2. [CLI Architecture: Cobra & Viper](./cobra-viper/skills/cobra-viper/SKILL.md)
 
 The definitive guide to building modern command-line applications. This covers the "Command-First" architecture, 12-factor configuration, and how to structure your application using Cobra and Viper exactly as they were intended to be used.
 
+### 3. [Go Spec Reviewer](./go-spec-reviewer/skills/go-spec-reviewer/SKILL.md)
+
+Review design specification documents for Go programs before implementation begins, applying Go philosophy and Cobra/Viper CLI conventions.
+
 ## Installation
+
+### Claude Code (via marketplace)
+
+Add this repo as a Claude Code marketplace, then install individual skills:
+
+```
+/plugin marketplace add tetienne/go-skills
+/plugin install go@go-skills
+/plugin install cobra-viper@go-skills
+/plugin install go-spec-reviewer@go-skills
+```
+
+### Other AI Agents (Copilot, etc.)
 
 Place the skills where your AI coding agent can find them:
 
